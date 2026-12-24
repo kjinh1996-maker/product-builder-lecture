@@ -158,5 +158,105 @@
     "decline": 1911,
     "flat": 82,
     "top_focus": 0.3
+  },
+  "2026-12-11": {
+    "date": "2026-12-11",
+    "path": "reports/2026-12-11.html",
+    "strong": "이스트에이드 (30.00%)",
+    "weak": "제테마 (-29.89%)",
+    "advance": 419,
+    "decline": 2066,
+    "flat": 85,
+    "top_focus": 0.68
+  },
+  "2026-12-14": {
+    "date": "2026-12-14",
+    "path": "reports/2026-12-14.html",
+    "strong": "휴네시온 (30.00%)",
+    "weak": "제이엘케이 (-16.58%)",
+    "advance": 1866,
+    "decline": 590,
+    "flat": 105,
+    "top_focus": 2.15
+  },
+  "2026-12-15": {
+    "date": "2026-12-15",
+    "path": "reports/2026-12-15.html",
+    "strong": "쿠콘 (29.96%)",
+    "weak": "전진바이오팜 (-17.61%)",
+    "advance": 953,
+    "decline": 1511,
+    "flat": 106,
+    "top_focus": 0.65
+  },
+  "2026-12-16": {
+    "date": "2026-12-16",
+    "path": "reports/2026-12-16.html",
+    "strong": "코츠테크놀로지 (30.00%)",
+    "weak": "광진실업 (-23.92%)",
+    "advance": 883,
+    "decline": 1573,
+    "flat": 118,
+    "top_focus": 0.11
+  },
+  "2026-12-17": {
+    "date": "2026-12-17",
+    "path": "reports/2026-12-17.html",
+    "strong": "대호특수강우 (30.00%)",
+    "weak": "에이전트AI (-20.53%)",
+    "advance": 1393,
+    "decline": 1029,
+    "flat": 137,
+    "top_focus": 0.07
+  },
+  "2026-12-18": {
+    "date": "2026-12-18",
+    "path": "reports/2026-12-18.html",
+    "strong": "엠비디 (30.00%)",
+    "weak": "대동금속 (-17.73%)",
+    "advance": 1270,
+    "decline": 1157,
+    "flat": 132,
+    "top_focus": 0.26
+  },
+  "2026-12-21": {
+    "date": "2026-12-21",
+    "path": "reports/2026-12-21.html",
+    "strong": "윈팩 (30.00%)",
+    "weak": "글로본 (-26.17%)",
+    "advance": 1621,
+    "decline": 838,
+    "flat": 124,
+    "top_focus": 0.51
+  },
+  "2026-12-22": {
+    "date": "2026-12-22",
+    "path": "reports/2026-12-22.html",
+    "strong": "비트맥스 (29.98%)",
+    "weak": "디티앤씨알오 (-29.98%)",
+    "advance": 1012,
+    "decline": 1412,
+    "flat": 130,
+    "top_focus": 0.82
+  },
+  "2026-12-23": {
+    "date": "2026-12-23",
+    "path": "reports/2026-12-23.html",
+    "strong": "유니온머티리얼 (30.00%)",
+    "weak": "더블유씨피 (-29.74%)",
+    "advance": 1421,
+    "decline": 1030,
+    "flat": 121,
+    "top_focus": 1.08
+  },
+  "2026-12-24": {
+    "date": "2026-12-24",
+    "path": "reports/2026-12-24.html",
+    "strong": "파이온엑스 (30.00%)",
+    "weak": "루닛 (-24.22%)",
+    "advance": 1050,
+    "decline": 1371,
+    "flat": 146,
+    "top_focus": 2.8
   }
 }
