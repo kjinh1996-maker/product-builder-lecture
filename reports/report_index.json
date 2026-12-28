@@ -258,5 +258,15 @@
     "decline": 1371,
     "flat": 146,
     "top_focus": 2.8
+  },
+  "2026-12-28": {
+    "date": "2026-12-28",
+    "path": "reports/2026-12-28.html",
+    "strong": "제논 (29.98%)",
+    "weak": "코스리거글로벌 (-19.46%)",
+    "advance": 824,
+    "decline": 1641,
+    "flat": 116,
+    "top_focus": 1.19
   }
 }
