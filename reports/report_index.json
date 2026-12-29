@@ -268,5 +268,15 @@
     "decline": 1641,
     "flat": 116,
     "top_focus": 1.19
+  },
+  "2026-12-29": {
+    "date": "2026-12-29",
+    "path": "reports/2026-12-29.html",
+    "strong": "제논 (29.97%)",
+    "weak": "광진실업 (-14.90%)",
+    "advance": 1686,
+    "decline": 794,
+    "flat": 73,
+    "top_focus": 3.86
   }
 }
