@@ -278,5 +278,15 @@
     "decline": 794,
     "flat": 73,
     "top_focus": 3.86
+  },
+  "2026-12-30": {
+    "date": "2026-12-30",
+    "path": "reports/2026-12-30.html",
+    "strong": "강원에너지 (29.99%)",
+    "weak": "더블유게임즈 (-12.22%)",
+    "advance": 1676,
+    "decline": 756,
+    "flat": 118,
+    "top_focus": 0.41
   }
 }
